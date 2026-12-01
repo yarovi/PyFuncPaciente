@@ -31,6 +31,10 @@
       "consultar-referencias-historial": {
         "digest": "ddd667fad27a40b86bfcbceb7e5998fcf386faf3714a3c3deec83a1af3201b43",
         "version": "0.0.2"
+      },
+      "crear-historial": {
+        "digest": "bae56668afda399d028c2f929c44ec126374b369cddf6581767e44b567759457",
+        "version": "0.0.1"
       }
     }
   }
