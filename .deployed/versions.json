@@ -23,6 +23,14 @@
       "actualizar-paciente": {
         "digest": "5bad1373a3e500ae4a54f89fa00ffcb0c48766887466a1a4b9f746fbf67ae54c",
         "version": "0.0.3"
+      },
+      "consultar-historial": {
+        "digest": "491ca88e6776017c792912a985530dfc8c23a58e30323f6734145b594b89a01b",
+        "version": "0.0.2"
+      },
+      "consultar-referencias-historial": {
+        "digest": "ddd667fad27a40b86bfcbceb7e5998fcf386faf3714a3c3deec83a1af3201b43",
+        "version": "0.0.2"
       }
     }
   }

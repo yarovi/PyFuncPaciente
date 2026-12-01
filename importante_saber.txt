@@ -1,4 +1,4 @@
-1ca5fe92d720dbb24ed671d7b64af23db315589cb3a36e5322ee4703322b8ee7
+
 
 #Ejemplo para probar desde do
 
@@ -28,3 +28,14 @@ doctl serverless deploy . \
 
   # Dar permisos al buil.sh
   hmod +x packages/default/actualizar-paciente/build.sh
+
+  # Example to historial
+  
+{
+  "__ow_method": "get",
+  "__ow_headers": {
+    "x-backend-api-key": "xxx"
+  },
+  "pagina": "1",
+  "limite": "2"
+}
