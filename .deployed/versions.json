@@ -35,6 +35,18 @@
       "crear-historial": {
         "digest": "bae56668afda399d028c2f929c44ec126374b369cddf6581767e44b567759457",
         "version": "0.0.1"
+      },
+      "obtener-historial": {
+        "digest": "7fb79d05db832b5f8ace16ba1546f5c6606b63f47f03e388d242b1b1f5017c66",
+        "version": "0.0.1"
+      },
+      "actualizar-historial": {
+        "digest": "0d12195fa7914fcbfbf4df31d7febc1201a6672a2be155eb27b482982576bd14",
+        "version": "0.0.1"
+      },
+      "anular-historial": {
+        "digest": "b000c436f1b413bc595a570e00a5f13665db046aa935d6b2a02c1244eeab1584",
+        "version": "0.0.1"
       }
     }
   }

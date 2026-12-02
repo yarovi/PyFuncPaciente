@@ -49,4 +49,22 @@ packages:
         environment:
           BACKEND_API_KEY: "${BACKEND_API_KEY}"
           DATABASE_URL: "${DATABASE_URL}"
+      - name: obtener-historial
+        runtime: python:3.13
+        web: true
+        environment:
+          BACKEND_API_KEY: "${BACKEND_API_KEY}"
+          DATABASE_URL: "${DATABASE_URL}"
+      - name: actualizar-historial
+        runtime: python:3.13
+        web: true
+        environment:
+          BACKEND_API_KEY: "${BACKEND_API_KEY}"
+          DATABASE_URL: "${DATABASE_URL}"
+      - name: anular-historial
+        runtime: python:3.13
+        web: true
+        environment:
+          BACKEND_API_KEY: "${BACKEND_API_KEY}"
+          DATABASE_URL: "${DATABASE_URL}"
           
